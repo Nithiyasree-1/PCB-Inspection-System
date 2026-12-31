@@ -47,6 +47,9 @@ Inference took 67 ms for one region on a Colab T4 GPU (a single measurement).
 | `04_evaluation` | Metrics for six regions |
 | `05_inference` | Test an uploaded image |
 | `06_demo` | Gradio web demo |
+01b and 02 are in the main folder; 03 to 06 are in notebooks/.
+
+
 
 To run the demo, open `06_demo` in Google Colab with a T4 GPU and run the cells in order. You can skip the single-image upload cell. Memory banks and results are saved to `MyDrive/PCB_INSPECTION/`.
 
